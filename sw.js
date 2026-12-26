@@ -1,5 +1,5 @@
 /* محاسبي — Service Worker: يعمل التطبيق دون إنترنت بعد أول زيارة */
-const CACHE = 'muhasibi-v4-1';
+const CACHE = 'muhasibi-v4-2';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './icon-maskable.svg'
 ];

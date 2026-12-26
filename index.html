@@ -758,6 +758,47 @@ html[data-theme="dark"] .topbar h2{color:#e8f1f7}
 }
 
 </style>
+<style id="readability-fix">
+/* إصلاح تباين: بطاقات النشاط وباقي الأسطح البيضاء في الوضع الليلي */
+.act-card{background:linear-gradient(155deg,#eef7f2,#e2efe9);border-color:#bcd8cc;color:#15242f}
+.act-card small{color:#42586b}
+.act-card.selected{background:linear-gradient(155deg,#cdeadd,#a9dcc6);border-color:#0b7a63;color:#0a2e24;box-shadow:0 0 0 3px rgba(11,122,99,.25)}
+.act-card.selected small{color:#075e4c}
+html[data-theme="dark"] .act-card{background:linear-gradient(155deg,#17334a,#10283a);border-color:#2a4a63;color:#eef6fb}
+html[data-theme="dark"] .act-card:hover{border-color:#1db894}
+html[data-theme="dark"] .act-card b{color:#ffffff}
+html[data-theme="dark"] .act-card small{color:#b9d2e2}
+html[data-theme="dark"] .act-card .ai{background:#0f3d33;color:#2fd3ab}
+html[data-theme="dark"] .act-card.selected{background:linear-gradient(155deg,#0f4a3a,#0b3a34);border-color:#2fd3ab;color:#ffffff;box-shadow:0 0 0 3px rgba(47,211,171,.35)}
+html[data-theme="dark"] .act-card.selected small{color:#c8f2e2}
+html[data-theme="dark"] .act-card.selected .ai{background:#1db894;color:#04241c}
+html[data-theme="dark"] label.fl{color:#dbe9f3}
+html[data-theme="dark"] .hint,html[data-theme="dark"] .login-card .sub,html[data-theme="dark"] .privacy-note{color:#b9d2e2}
+html[data-theme="dark"] .field:focus{background:#0e2033;color:#eef6fb}
+html[data-theme="dark"] .field::placeholder{color:#8fb0c4}
+html[data-theme="dark"] .topbar{background:rgba(10,26,40,.92);border-bottom-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .btn-ghost{background:#17334a;border-color:#2a4a63;color:#eef6fb}
+html[data-theme="dark"] .btn-ghost:hover{background:#1d405c;border-color:#1db894}
+html[data-theme="dark"] .icon-btn{background:#17334a;border-color:#2a4a63;color:#b9d2e2}
+html[data-theme="dark"] .icon-btn:hover{color:#fff;border-color:#1db894}
+html[data-theme="dark"] .type-toggle{background:#0e2033}
+html[data-theme="dark"] .type-toggle button{color:#b9d2e2}
+html[data-theme="dark"] .type-toggle button.sel-in{background:#0f4a3a;color:#3ecf8e}
+html[data-theme="dark"] .type-toggle button.sel-ex{background:#4a2320;color:#ff9a8f}
+html[data-theme="dark"] .cat-chips button{background:#17334a;color:#dbe9f3}
+html[data-theme="dark"] .cat-chips button:hover{background:#0f4a3a;color:#c8f2e2}
+html[data-theme="dark"] .bar-track{background:#0e2033}
+html[data-theme="dark"] tbody tr:hover{background:rgba(245,185,66,.10)}
+html[data-theme="dark"] .tool-out{background:#0f2c38;border-color:#24505c;color:var(--ink)}
+html[data-theme="dark"] .modal{background:#122636;color:var(--ink)}
+html[data-theme="dark"] .story-acts span{color:#eef6fb}
+html[data-theme="dark"] .backup-banner{background:#2a2410;border-color:#5a4a1a;color:#f5d98f}
+html[data-theme="dark"] .chat-chips button:nth-child(3n+1){background:#0f3d33;border-color:#1db894;color:#c8f2e2}
+html[data-theme="dark"] .chat-chips button:nth-child(3n+2){background:#14324a;border-color:#2a6a9e;color:#cfe6f5}
+html[data-theme="dark"] .chat-chips button:nth-child(3n){background:#2a2410;border-color:#8a6a1a;color:#f5d98f}
+html[data-theme="dark"] .v4-side-card:not(.dark){background:linear-gradient(160deg,#17334a,#0f2c38 80%);border-color:#24505c;color:var(--ink)}
+@media(max-width:820px){html[data-theme="dark"] tbody tr{background:#122636}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main-content">تخطَّ إلى المحتوى</a>
